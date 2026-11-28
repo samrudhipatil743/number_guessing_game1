@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+:root{--ink:#202438;--muted:#85899b;--purple:#7564ed;--line:#ececf4}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:35px 16px;display:grid;place-items:center;background:radial-gradient(circle at 10% 10%,#e9e5ff,transparent 30%),radial-gradient(circle at 90% 90%,#e5f2ff,transparent 27%),#f6f7fb;color:var(--ink);font-family:'DM Sans',sans-serif}
+.layout{width:min(100%,960px);display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch}
+.game-card,.history-card{background:white;border:1px solid #eeeff5;border-radius:25px;box-shadow:0 20px 60px #292b5214}
+.game-card{padding:29px 34px 25px}header{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:1.6px}
+.logo{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:var(--purple);color:white;font:800 20px Manrope}.pill{margin-left:auto;padding:7px 11px;border-radius:30px;background:#f1efff;color:var(--purple);font-weight:700}
+.intro{margin:40px 0 25px}.eyebrow{margin:0 0 9px;color:var(--purple);font-size:10px;font-weight:700;letter-spacing:1.8px}
+h1,h2{font-family:Manrope,sans-serif;margin:0;letter-spacing:-1px}h1{font-size:clamp(32px,5vw,43px);line-height:1.13}h1 span{color:var(--purple)}h2{font-size:21px}
+.desc{max-width:390px;color:var(--muted);font-size:13px;line-height:1.65;margin:13px 0 0}
+label{display:block;margin:15px 0 8px;color:#6f7386;font-size:10px;font-weight:800;letter-spacing:1.2px}
+input{width:100%;border:1px solid var(--line);background:#fbfbfe;border-radius:11px;padding:13px 14px;color:var(--ink);font:500 14px 'DM Sans';outline:none}
+input:focus{border-color:var(--purple);box-shadow:0 0 0 3px #7564ed1c}.guess-label{margin-top:20px}
+.controls{display:grid;grid-template-columns:1fr auto;gap:10px}#guess-input{font-size:19px;font-weight:700}
+button{border:0;border-radius:11px;background:var(--purple);color:white;font:700 13px 'DM Sans';cursor:pointer;transition:.2s}
+button:hover{background:#5d4bd5;transform:translateY(-1px)}button:disabled,input:disabled{opacity:.5;cursor:not-allowed}
+#guess-btn{padding:0 19px}.feedback{min-height:43px;display:flex;align-items:center;padding:10px 13px;margin-top:10px;background:#f7f6ff;color:#6555d0;border-radius:10px;font-size:12px}
+.feedback.success{background:#ecf9f2;color:#238253}.feedback.error{background:#fff0f1;color:#c34254}
+.stats{display:flex;justify-content:space-between;align-items:center;border-block:1px solid var(--line);margin:22px 0 18px;padding:16px 5px}.stats div{display:grid;gap:4px;flex:1;text-align:center}.stats strong{font:800 20px Manrope}.stats small{color:#9a9cac;font-size:9px;letter-spacing:1px;font-weight:700}.stats i{height:30px;width:1px;background:var(--line)}
+.start{width:100%;padding:14px 17px;text-align:left}.start span{float:right;font-size:17px}.hint{text-align:center;color:#a0a3b1;font-size:10px;margin:13px 0 0}
+.history-card{padding:28px 25px;display:flex;flex-direction:column;min-height:400px}.history-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.clear{padding:8px 11px;background:#f1efff;color:var(--purple);font-size:11px}
+#history-list{display:grid;gap:10px;margin-top:24px}.history-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 12px;border:1px solid var(--line);border-radius:12px}
+.player{font-size:12px;font-weight:700}.detail{color:var(--muted);font-size:10px;margin-top:4px}.score{color:var(--purple);font:800 14px Manrope;white-space:nowrap}
+.empty{text-align:center;color:var(--muted);font-size:12px;padding:40px 0}.foot{margin-top:auto;padding-top:22px;display:flex;gap:8px;align-items:center;color:#a0a3b1;font-size:10px}.foot span{width:7px;height:7px;border-radius:50%;background:#52bd85}
+@media(max-width:740px){body{padding:20px 12px}.layout{grid-template-columns:1fr;max-width:490px;gap:15px}.game-card{padding:24px 22px}.history-card{min-height:260px;padding:23px}.intro{margin-top:32px}}
